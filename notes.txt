@@ -1,1 +1,12 @@
-I am learning cybersecurity
+Day 1 - Linux File Permissions
+
+r = Read (4)
+w = Write (2)
+x = Execute (1)
+
+chmod = Change file permissions
+
+chmod 644 = Owner can read/write, others can read.
+chmod 755 = Owner can read/write/execute, others can read/execute.
+
+ls -l = View file permissions.I am learning cybersecurity
