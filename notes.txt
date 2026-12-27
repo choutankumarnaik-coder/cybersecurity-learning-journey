@@ -10,3 +10,23 @@ chmod 644 = Owner can read/write, others can read.
 chmod 755 = Owner can read/write/execute, others can read/execute.
 
 ls -l = View file permissions.I am learning cybersecurity
+
+Day 2 - Linux Users, Groups and Ownership
+
+whoami = Displays current username.
+id = Displays user ID and group ID.
+who = Shows logged-in users.
+groups = Displays groups of current user.
+sudo = Runs commands with elevated privileges.
+
+chown = Changes file owner.
+chgrp = Changes file group.
+
+Example:
+sudo chown kali:kali ownership_test.txt
+sudo chgrp sudo ownership_test.txt
+
+Linux ownership consists of:
+1. Owner
+2. Group
+3. Others
