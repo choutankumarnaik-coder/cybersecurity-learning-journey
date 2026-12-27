@@ -30,3 +30,20 @@ Linux ownership consists of:
 1. Owner
 2. Group
 3. Others
+
+Day 3 - Linux Processes, Services and Logs
+
+ps = Displays running processes.
+ps aux = Displays all running processes.
+top = Monitors processes, CPU and memory usage.
+pgrep = Finds a process using its name.
+kill = Sends a signal to a process (default: SIGTERM).
+systemctl = Manages and inspects system services.
+systemctl status = Checks service status.
+journalctl = Displays system logs.
+journalctl -u = Displays logs of a specific service.
+journalctl -n 15 = Displays the latest 15 log entries.
+
+PID = Process ID.
+CRON = Runs scheduled tasks.
+NetworkManager = Manages network connections.
