@@ -47,3 +47,21 @@ journalctl -n 15 = Displays the latest 15 log entries.
 PID = Process ID.
 CRON = Runs scheduled tasks.
 NetworkManager = Manages network connections.
+
+
+Day 4 - Linux Networking Basics
+
+ip addr = Displays IP addresses and network interfaces.
+ip route = Displays the routing table.
+ping = Tests network connectivity.
+nslookup = Finds the IP address of a domain name.
+ss -tuln = Displays listening TCP and UDP ports.
+ss -tun = Displays active TCP and UDP sockets.
+hostname = Displays the computer name.
+
+IP address = Identifies a device on a network.
+DNS = Converts domain names into IP addresses.
+Gateway = Connects a local network to other networks.
+TCP = Connection-oriented communication protocol.
+UDP = Connectionless communication protocol.
+DHCP = Automatically assigns IP addresses.
