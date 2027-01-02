@@ -65,3 +65,25 @@ Gateway = Connects a local network to other networks.
 TCP = Connection-oriented communication protocol.
 UDP = Connectionless communication protocol.
 DHCP = Automatically assigns IP addresses.
+
+
+Day 5 - Linux Networking Tools
+
+curl = Communicates with websites and servers.
+curl -I = Displays HTTP response headers.
+curl -v = Displays detailed connection information.
+wget = Downloads files from websites.
+traceroute = Displays the network path to a destination.
+ip neigh = Displays nearby network devices and their IP/MAC information.
+ss -tun = Displays TCP and UDP sockets.
+
+HTTP 200 = Successful response.
+HTTP 403 = Forbidden.
+HTTP 404 = Not found.
+HTTP 500 = Internal server error.
+
+TLS = Provides encrypted communication.
+HTTPS = Secure HTTP communication.
+MAC = Media Access Control address.
+ARP = Resolves IPv4 addresses to MAC addresses.
+NDP = IPv6 neighbour discovery.
